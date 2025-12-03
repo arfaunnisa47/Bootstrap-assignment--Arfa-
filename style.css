@@ -1,0 +1,296 @@
+.carousel-inner img {
+    height: 55rem;
+    width: 20rem;
+    object-fit: scale-down;
+}
+
+.Navbar {
+    border: 8px solid gray;
+    border-radius: 4px;
+}
+
+.Navbar a {
+    font-size: 2rem;
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Navbar span {
+    font-size: 45px;
+    color: grey;
+}
+
+.Navbar li a {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    color: black;
+}
+
+.grid img {
+    height: 30rem;
+    border: 4px solid black;
+    outline: 6px solid #ccc;
+    outline-offset: 4px;
+}
+
+.grid p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 1.2rem;
+    color: black;
+    margin-top: 2rem;
+    margin-left: 5rem;
+}
+
+.mission h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 2rem;
+    font-size: 3.1rem;
+    text-align: center;
+    font-weight: bold;
+}
+
+.mission span {
+    color: grey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.mission col {
+    margin-left: 10rem;
+    margin-top: 2rem;
+}
+
+.mission .card {
+    width: 18rem;
+    border: 2.9px solid black;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.35), 0 0 10px rgba(180, 180, 180, 0.4);
+    width: 28rem;
+    margin-left: 70px;
+    margin-right: -50px;
+}
+
+.mission h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-top: 2rem;
+    font-weight: bold;
+}
+
+.mission span {
+    color: grey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.mission p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Footer footer {
+    background: #fff;
+    color: #000;
+}
+
+.Footer h5 {
+    color: grey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Footer p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.Footer li a {
+    color: grey;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    margin-left: 10rem;
+}
+
+.Footer .last {
+    border-top: 1px solid #ccc;
+    color: #000;
+    color: #000;
+    font-size: 1.4rem;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+/*Aboutus page designing*/
+.about video {
+    height: 30rem;
+    width: 92rem;
+    margin-bottom: 2rem;
+    margin-left: 1rem;
+    object-fit: fill;
+}
+
+.about .card {
+    width: 25rem;
+    border: 4px solid rgb(148, 131, 131);
+    outline: 6px solid #ccc;
+    outline-offset: 4px;
+}
+
+.about h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.about h5 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.about p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.client h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    font-weight: bold;
+    margin-top: 2rem;
+}
+
+.client .card {
+    width: 25rem;
+    border: 1px solid black;
+    border-radius: 9px;
+    box-shadow: 0 19px 15px rgba(0, 0, 0, 0.35), 0 0 10px rgba(180, 180, 180, 0.4);
+}
+
+.client .img-agent {
+    width: -90rem;
+}
+
+.client img {
+    width: 25rem;
+}
+
+.client h5 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.client p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+.client span {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: grey;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/*Services page designing*/
+.service video {
+    height: 30rem;
+    width: 90rem;
+    margin-bottom: 2rem;
+    margin-left: 1rem;
+    object-fit: fill;
+}
+
+.service h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.service span {
+    color: grey;
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.service .container {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.service .card {
+    width: 18rem;
+}
+
+/*forrent page designing and forsale page designing*/
+.rent h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.rent span {
+    color: grey;
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.rent .card {
+    width: 18rem;
+}
+
+.rent h5 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+}
+
+.rent .btn {
+    font-weight: bold;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+}
+
+/*commerical page designing*/
+.comm h1 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-weight: bold;
+    text-align: center;
+}
+
+.comm span {
+    color: grey;
+    font-weight: bold;
+    font-size: 3rem;
+}
+
+.comm .container-fluid {
+    border: 4px solid rgb(148, 131, 131);
+}
+
+.comm .card {
+    width: 18rem;
+    background-color: #000;
+    border: 3px solid grey;
+}
+
+.comm h5 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: grey;
+}
+
+.comm h3 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: grey;
+}
+
+.comm p {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: grey;
+}
+
+.comm h4 {
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    color: grey;
+}
+
+/*contact page designing*/
+.Contact img {
+    border: 4px solid rgb(148, 131, 131);
+    outline: 6px solid #ccc;
+    outline-offset: 4px;
+}
+
+.Contact iframe {
+    border: 4px solid rgb(148, 131, 131);
+    outline: 6px solid #ccc;
+    outline-offset: 4px;
+}
